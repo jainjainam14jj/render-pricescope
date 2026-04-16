@@ -774,7 +774,7 @@ function StackCalculator() {
           </div>
         </div>
         <p style={{ color: "var(--color-text-faint)", fontSize: "11px", marginBottom: "16px" }}>
-          Includes historical price inflation per platform. Render: 0% inflation | Heroku: +15%/yr | Railway: +8%/yr | Fly.io: −5%/yr
+          Includes historical price inflation per platform. Render: 0% inflation | Heroku: +10%/yr | Railway: +5%/yr | Fly.io: −5%/yr
         </p>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -870,7 +870,7 @@ function StackCalculator() {
                   3-Year Heroku → Render savings: ${tcoSaving3yr.toLocaleString()}
                 </p>
                 <p className="text-xs mt-0.5" style={{ color: "var(--color-text-muted)" }}>
-                  Includes Heroku's historical +15%/yr price inflation compounded over 3 years
+                  Includes Heroku's historical +10%/yr price inflation compounded over 3 years
                 </p>
               </div>
             )}
